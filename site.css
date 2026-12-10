@@ -1,0 +1,84 @@
+/* CrossNew / Nomiss 官网 — 象牙极简主题（与 App 视觉统一） */
+:root{
+  --bg:#f7f5f0;--surface:#ffffff;--panel:#fbfaf6;--ink:#20201e;--ink-soft:#4a4a46;
+  --muted:#85857e;--line:#e7e4dc;--accent:#b08a4e;--accent-deep:#91703a;--accent-soft:#f3ecdd;
+  --green:#6d8064;--green-soft:#eaf0e5;--shadow:0 12px 34px rgba(80,65,40,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Roboto,Helvetica,Arial,sans-serif;
+  font-size:15px;line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶部导航 */
+.nav{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.92);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1040px;margin:0 auto;padding:11px 24px;display:flex;align-items:center;gap:26px}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand img{height:36px;width:auto;object-fit:contain;display:block}
+.brand .brand-word{font-weight:750;font-size:17px;letter-spacing:-.02em}
+.nav-links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.nav-links a{font-size:13.5px;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent}
+.nav-links a.active{color:var(--accent-deep);border-bottom-color:var(--accent);font-weight:650}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--surface)}
+.lang button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;padding:5px 12px;cursor:pointer}
+.lang button.on{background:var(--accent);color:#fff;font-weight:650}
+@media(max-width:600px){.nav-in{padding:10px 16px;gap:12px}.brand img{height:30px}.nav-links{gap:13px}.nav-links a{font-size:12.5px}.lang button{padding:4px 9px;font-size:11.5px}}
+
+/* 通用容器与组件 */
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.hero{padding:76px 0 46px}
+.hero h1{font-size:42px;line-height:1.25;letter-spacing:-.035em;margin:0 0 14px;font-weight:780}
+.hero .kicker{color:var(--accent-deep);font-size:12.5px;letter-spacing:.14em;font-weight:700;margin-bottom:14px}
+.hero p{font-size:16px;color:var(--ink-soft);max-width:660px;margin:0 0 26px}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:#fff;border-radius:12px;
+  padding:12px 22px;font-size:14px;font-weight:700;box-shadow:0 10px 22px rgba(176,138,78,.22);transition:transform .18s,background .2s}
+.btn:hover{background:var(--accent-deep);text-decoration:none;transform:translateY(-1px)}
+.btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent-deep)}
+.section{padding:30px 0 46px}
+.section h2{font-size:24px;letter-spacing:-.025em;margin:0 0 8px;font-weight:750}
+.section .sub{color:var(--muted);font-size:13.5px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:var(--shadow)}
+.card h3{font-size:15.5px;margin:0 0 8px;font-weight:700}
+.card p{font-size:13px;color:var(--ink-soft);margin:0}
+.card .ic{width:36px;height:36px;border-radius:10px;background:var(--accent-soft);color:var(--accent-deep);
+  display:grid;place-items:center;font-size:18px;margin-bottom:12px}
+.facts{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+.facts h2{font-size:19px;margin:0 0 16px}
+.facts dl{display:grid;grid-template-columns:180px 1fr;gap:10px 20px;margin:0;font-size:13.5px}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0;color:var(--ink);font-weight:600;word-break:break-word}
+@media(max-width:600px){.facts dl{grid-template-columns:1fr;gap:2px 0}.facts dd{margin-bottom:10px}}
+
+/* 文档型页面（隐私/支持） */
+.doc{max-width:820px;margin:0 auto;padding:48px 24px 80px}
+.doc-head{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}
+.doc-head h1{font-size:31px;letter-spacing:-.03em;margin:0 0 8px;font-weight:770}
+.doc-head .meta{color:var(--muted);font-size:13px}
+.doc h2{font-size:18px;margin:34px 0 10px;letter-spacing:-.015em;font-weight:720;display:flex;gap:9px;align-items:baseline}
+.doc h2 .num{color:var(--accent);font-size:15px;font-weight:700;flex:none}
+.doc p{margin:0 0 13px;font-size:14px;color:var(--ink-soft)}
+.doc ul{margin:0 0 13px;padding-left:21px}
+.doc li{font-size:14px;color:var(--ink-soft);margin-bottom:7px}
+.doc strong{color:var(--ink);font-weight:680}
+.doc .note{background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:0 11px 11px 0;
+  padding:14px 18px;font-size:13px;color:var(--ink-soft);margin:20px 0}
+.doc .info{background:var(--green-soft);border-left:3px solid var(--green);border-radius:0 11px 11px 0;
+  padding:14px 18px;font-size:13px;color:var(--ink-soft);margin:20px 0}
+.doc .contact{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:20px 22px;margin-top:22px}
+.doc .contact p{margin:0 0 6px}
+.doc .faq{border-bottom:1px solid var(--line);padding:16px 0}
+.doc .faq:last-of-type{border-bottom:0}
+.doc .faq h3{font-size:14.5px;margin:0 0 6px}
+
+/* 页脚 */
+.footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 46px;color:var(--muted);font-size:12.5px}
+.footer-in{max-width:1040px;margin:0 auto;padding:0 24px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.footer-in .spacer{margin-left:auto}
+.footer a{color:var(--muted)}
+.lang-block[hidden]{display:none!important}
+@media print{.nav{position:static}.btn{display:none}body{background:#fff}.card,.facts,.doc{break-inside:avoid}}
